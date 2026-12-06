@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zhanel Nursapa</title>
+<meta name="description" content="">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,400;1,600&family=Montserrat:wght@400;500;600&subset=cyrillic,cyrillic-ext&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21C5 15 2 11.5 2 8a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 3.5-3 7-10 13z"/></symbol>
+  <symbol id="lip" viewBox="0 0 24 24"><rect x="7" y="14" width="10" height="7" rx="1"/><rect x="8" y="10" width="8" height="4"/><path d="M8 10l1-6 5 3-1 3"/></symbol>
+  <symbol id="sakura" viewBox="0 0 24 24"><g transform="translate(12 12)"><ellipse cy="-5" rx="3" ry="4.5"/><ellipse cy="-5" rx="3" ry="4.5" transform="rotate(72)"/><ellipse cy="-5" rx="3" ry="4.5" transform="rotate(144)"/><ellipse cy="-5" rx="3" ry="4.5" transform="rotate(216)"/><ellipse cy="-5" rx="3" ry="4.5" transform="rotate(288)"/><circle r="1.2"/></g></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 2l2 7 7 3-7 3-2 7-2-7-7-3 7-3z"/></symbol>
+</svg>
+<div id="petals" aria-hidden="true"></div>
+<a class="skip" href="#main" data-i18n="skip"></a>
+<header class="top">
+  <nav aria-label="Main"><ul>
+    <li><a href="#home" data-i18n="n_home"></a></li><li><a href="#about" data-i18n="n_about"></a></li>
+    <li><a href="#education" data-i18n="n_edu"></a></li><li><a href="#skills" data-i18n="n_skills"></a></li>
+    <li><a href="#portfolio" data-i18n="n_port"></a></li><li><a href="#hobbies" data-i18n="n_hob"></a></li>
+    <li><a href="#achievements" data-i18n="n_ach"></a></li><li><a href="#plans" data-i18n="n_plans"></a></li>
+    <li><a href="#contact" data-i18n="n_contact"></a></li>
+  </ul></nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button data-lang="kk">ҚАЗ</button><button data-lang="ru">РУС</button><button data-lang="en">ENG</button>
+  </div>
+</header>
+
+<main id="main">
+<section id="home" class="hero">
+  <svg class="ic i1"><use href="#heart"/></svg><svg class="ic i2"><use href="#lip"/></svg>
+  <svg class="ic i3"><use href="#sakura"/></svg><svg class="ic i4"><use href="#spark"/></svg>
+  <div class="hero-text">
+    <p class="orn">✦ ❖ ✦</p>
+    <h1>Zhanel Nursapa</h1>
+    <p class="role" data-i18n="hero_role"></p>
+    <p class="lead" data-i18n="hero"></p>
+    <a class="btn" href="#about" data-i18n="cta"></a>
+  </div>
+  <img class="arch" src="assets/me.jpg" alt="" data-i18n-alt="photo_alt">
+</section>
+
+<section id="about"><h2 data-i18n="n_about"></h2><p class="orn">❀</p>
+  <p data-i18n="about"></p><p data-i18n="about2"></p><p data-i18n="about3"></p><p data-i18n="about4"></p></section>
+
+<section id="education"><h2 data-i18n="n_edu"></h2><p class="orn">❖</p>
+  <ol class="tl">
+    <li><span class="yr" data-i18n="e_y1"></span><h3 data-i18n="e_school_t"></h3><p data-i18n="e_school_d"></p></li>
+    <li><span class="yr" data-i18n="e_y2"></span><h3 data-i18n="e_kbtu_t"></h3><p data-i18n="e_kbtu_d"></p></li>
+    <li><span class="yr" data-i18n="e_y3"></span><h3 data-i18n="e_music_t"></h3><p data-i18n="e_music_d"></p></li>
+  </ol>
+  <h3 class="sub" data-i18n="e_courses"></h3><p class="orn">✧ ✦ ✧</p>
+  <div class="subjects">
+    <article class="sj a"><span aria-hidden="true">❀</span><h4>Enterprise Architecture</h4><p data-i18n="sj1"></p></article>
+    <article class="sj b"><span aria-hidden="true">✦</span><h4>Software Engineering</h4><p data-i18n="sj2"></p></article>
+    <article class="sj c"><span aria-hidden="true">❖</span><h4>Object-Oriented Programming</h4><p data-i18n="sj3"></p></article>
+  </div>
+</section>
+
+<section id="skills"><div class="panel">
+  <p class="small"><span aria-hidden="true">❦</span> <span data-i18n="s_label"></span></p>
+  <h2 data-i18n="s_title"></h2><p data-i18n="s_text"></p>
+  <ul class="chips">
+    <li class="g">C++</li><li class="p">Python</li><li class="p">Java</li><li class="g">HTML</li><li class="p">CSS</li><li class="l">JavaScript</li>
+    <li class="g">SQL</li><li class="p">PostgreSQL</li><li class="l">Git</li><li class="g">UML</li><li class="p">ArcGIS</li>
+    <li class="l">Computer Networks</li><li class="g">Cybersecurity</li><li class="p">AI &amp; ML</li>
+  </ul></div>
+</section>
+
+<section id="portfolio"><h2 data-i18n="n_port"></h2><p class="orn">✧</p>
+  <div class="grid">
+    <article class="card"><h3>Air Pollution Website</h3><p data-i18n="p1"></p></article>
+    <article class="card"><h3>Family Budget Tracker</h3><p data-i18n="p2"></p></article>
+    <article class="card"><h3>Kino Search</h3><p data-i18n="p3"></p></article>
+    <article class="card"><h3>University Information System</h3><p data-i18n="p4"></p></article>
+    <article class="card"><h3 data-i18n="p5t"></h3><p data-i18n="p5"></p></article>
+  </div>
+  <p class="note" data-i18n="p_more"></p>
+</section>
+
+<section id="hobbies"><h2 data-i18n="n_hob"></h2><p class="orn">✿</p>
+  <div class="grid">
+    <article class="card"><h3 data-i18n="h_anime"></h3><p>Attack on Titan · Death Note · The Promised Neverland · Spirited Away</p></article>
+    <article class="card"><h3 data-i18n="h_japan"></h3><p data-i18n="h_japan_t"></p></article>
+    <article class="card"><h3 data-i18n="h_cosm"></h3><p data-i18n="h_cosm_t"></p></article>
+    <article class="card"><h3 data-i18n="h_piano"></h3><p data-i18n="h_piano_t"></p></article>
+    <article class="card"><h3 data-i18n="h_vol"></h3><p data-i18n="h_vol_t"></p></article>
+    <article class="card"><h3 data-i18n="h_gifts"></h3><p data-i18n="h_gifts_t"></p></article>
+  </div>
+  <div class="panel music">
+    <h3 data-i18n="m_title"></h3>
+    <div class="cols">
+      <div><h4 data-i18n="m_art"></h4><ol><li>M'Dee</li><li>The Weeknd</li><li>Kazybek Kuraiysh</li><li>Bruno Mars</li><li>Batyr</li></ol></div>
+      <div><h4 data-i18n="m_trk"></h4><ol><li>Гүл Алматы — Batyr</li><li>double take — Dhruv</li><li>Жан сырым — Qurmash Makhan</li><li>нужна — M'Dee</li><li>Mahabbatym — Sadraddin</li></ol></div>
+    </div>
+    <div class="gallery">
+      <figure><img src="assets/spotify1.jpg" alt="" data-i18n-alt="m_s1a" loading="lazy"><figcaption data-i18n="m_s1"></figcaption></figure>
+      <figure><img src="assets/spotify2.jpg" alt="" data-i18n-alt="m_s2a" loading="lazy"><figcaption data-i18n="m_s2"></figcaption></figure>
+    </div>
+    <p class="note"><span data-i18n="m_min"></span> · <span data-i18n="m_genre"></span></p>
+  </div>
+  <h3 data-i18n="g_title"></h3>
+  <div class="gallery">
+    <figure><img src="assets/flowers.jpg" alt="" data-i18n-alt="g1a" loading="lazy"><figcaption data-i18n="g1"></figcaption></figure>
+    <figure><img src="assets/balloons.jpg" alt="" data-i18n-alt="g2a" loading="lazy"><figcaption data-i18n="g2"></figcaption></figure>
+    <figure><img src="assets/games.jpg" alt="" data-i18n-alt="g3a" loading="lazy"><figcaption data-i18n="g3"></figcaption></figure>
+  </div>
+</section>
+
+<section id="achievements"><h2 data-i18n="n_ach"></h2><p class="orn">✦</p>
+  <ul class="list"><li data-i18n="a1"></li><li data-i18n="a2"></li><li data-i18n="a3"></li><li data-i18n="a4"></li></ul>
+</section>
+
+<section id="plans"><h2 data-i18n="n_plans"></h2><p class="orn">❖</p>
+  <ul class="list"><li data-i18n="pl1"></li><li data-i18n="pl2"></li><li data-i18n="pl3"></li></ul>
+</section>
+
+<section id="contact"><h2 data-i18n="n_contact"></h2><p class="orn">❀</p>
+  <p data-i18n="c_text"></p>
+  <p class="social"><a id="ig" href="https://www.instagram.com/___zhanell/" rel="noopener" target="_blank">Instagram · ___zhanell</a>
+  <a id="li" href="#" rel="noopener" target="_blank">LinkedIn · Nursapa Zhanel</a></p>
+  <form id="form" novalidate>
+    <label for="nm" data-i18n="f_name"></label><input id="nm" autocomplete="name">
+    <label for="ms" data-i18n="f_msg"></label><textarea id="ms" rows="4"></textarea>
+    <p id="err" role="alert"></p>
+    <button class="btn" type="submit" data-i18n="f_send"></button>
+  </form>
+  <p class="note" data-i18n="privacy"></p>
+</section>
+</main>
+<footer><p class="orn">✦ ❖ ✦</p>Zhanel Nursapa · KBTU · 2026</footer>
+<script src="script.js"></script>
+</body>
+</html>
