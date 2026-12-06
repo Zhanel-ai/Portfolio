@@ -22,5 +22,4 @@ Coding Conventions
   - Ensure all DOM queries safely check for element existence before attaching listeners.
 Asset & Deployment Rules
 - Store all new images or media inside assets/ using lowercase, web-friendly filenames without spaces.
-- Keep all paths relative so the site works both locally (index.html) and on static HTTPS hosts (such as Netlify or GitHub Pages).
-- Before finalizing changes for submission, verify that README.md reflects the latest public HTTPS URL and final Git commit hash.
+- Keep all paths relative so the site works both locally (index.html) and on static HTTPS hosts.
